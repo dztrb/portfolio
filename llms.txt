@@ -1,0 +1,63 @@
+# Anthony Maclean (MACLEAN.DEV)
+
+> Full-stack software engineer and B.Tech Information Technology (Software Engineering) student at Takoradi Technical University, Ghana, and Software Engineer at BLAZONES. Builds scalable management systems, enterprise web applications, warehouse logistics platforms, and modern digital solutions for businesses and communities locally and remotely.
+
+## Profile Summary
+
+- **Full Name:** Anthony Maclean
+- **Brand:** MACLEAN.DEV
+- **Role:** Full-Stack Software Engineer (BLAZONES & Freelance)
+- **Education:** B.Tech Information Technology (Software Engineering), Computer Science Department, Takoradi Technical University (TTU), Ghana (2022–Present)
+- **Leadership & Recognition:** Treasurer, Information Technology Students Union (ITSU); Class Representative at TTU; Best Media Personality Award recipient
+- **Location:** Takoradi / Accra, Ghana (Open to remote work globally)
+- **Languages Spoken:** English, Fante, Twi, Ga
+- **Website:** https://www.macleancode.online/
+
+## Core Technical Stack
+
+- **Languages:** JavaScript, TypeScript, Python, PHP, HTML5, CSS3, SQL
+- **Frontend:** React, Next.js, Tailwind CSS, UI/UX Design (Figma)
+- **Backend:** Node.js, Express.js, Laravel
+- **Databases & Cloud:** MongoDB, MySQL, Firebase, Docker, Git/GitHub
+
+## Featured Software Projects
+
+- [STCCI](https://stcci.org/): Official web platform for the Sekondi-Takoradi Chamber of Commerce and Industry, connecting businesses, investors, and entrepreneurs across Ghana's Western Region.
+- [JINS FLOW](https://jins-flow.com/): Enterprise contractor work-tracking and multi-stage payment disbursement system for JINS Company Limited, streamlining telecom and construction operations.
+- [JINS Stock & WMS](https://wms.jins-flow.com/): Materials custody and warehouse management system for JINS Company Limited covering fiber logistics, real-time inventory levels, issues, and restock tracking.
+- [AttendSys](https://attendsys.app): Auditable attendance infrastructure for enterprises and campuses featuring GPS geofencing, single-device binding, and tamper-evident audit logs.
+- [ACCOMODATION FINDER](https://accomodationfinder.infinityfreeapp.com/): Secure room-booking and accommodation discovery platform that protects funds until users physically confirm their rooms.
+- **Mannequin Sales Management System:** Retail inventory tracking, order processing, invoicing, and sales analytics platform built for a Tema-based retail business.
+- **Rent & Hotel Management System:** Hospitality and property platform for hotel bookings, room allocation, rent payments, tenant records, and financial reporting.
+
+## Verified Credentials & Certifications
+
+- IBM SkillsBuild: Digital Literacy
+- IBM SkillsBuild: AI-Enabled Applications for Customer Service
+- IBM SkillsBuild: Project Management Fundamentals
+- IBM SkillsBuild: Data Literacy
+- IBM SkillsBuild: Web Development Fundamentals
+- IBM SkillsBuild: Cybersecurity Fundamentals
+- Full-Stack Web Development (Udemy)
+- Python for Everybody (University of Michigan / Coursera)
+
+## Website Pages
+
+- [Home](https://www.macleancode.online/): Overview, tech stack, featured projects, and quick contact.
+- [About](https://www.macleancode.online/about): Biography, education, leadership, and engineering philosophy.
+- [Projects](https://www.macleancode.online/projects): Full showcase of live web applications and management systems, plus development workflow.
+- [Skills](https://www.macleancode.online/skills): Programming languages, frameworks, databases, and daily tools.
+- [Experience](https://www.macleancode.online/experience): Academic background, freelance software engineering experience, and continuous learning timeline.
+- [Certificates](https://www.macleancode.online/certificates): Verified IBM SkillsBuild badges and recognition awards.
+- [Testimonials](https://www.macleancode.online/testimonials): Reviews from clients, business owners, and colleagues in Ghana.
+- [Contact](https://www.macleancode.online/contact): Direct email, WhatsApp inquiry form, and social links.
+
+## Contact & Profiles
+
+- **Email:** anthonymaclean100@gmail.com
+- **Phone / WhatsApp:** +233 20 979 5146 (https://wa.me/233209795146)
+- **GitHub:** https://github.com/dztrb
+- **LinkedIn:** https://www.linkedin.com/in/anthony-maclean-0b56363b3
+- **X (Twitter):** https://x.com/dhisturb_sdw
+- **Instagram:** https://www.instagram.com/dztrbmclean_
+- **YouTube:** https://youtube.com/@nipawoplanss

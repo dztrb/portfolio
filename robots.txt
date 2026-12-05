@@ -1,0 +1,30 @@
+User-agent: *
+Allow: /
+Disallow: /convert
+Disallow: /convert.html
+Disallow: /*.bak$
+Disallow: /*.zip$
+
+# Explicitly welcome AI search & GEO crawlers
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+Sitemap: https://www.macleancode.online/sitemap.xml
