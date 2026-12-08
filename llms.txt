@@ -26,6 +26,7 @@
 - [JINS FLOW](https://jins-flow.com/): Enterprise contractor work-tracking and multi-stage payment disbursement system for JINS Company Limited, streamlining telecom and construction operations.
 - [JINS Stock & WMS](https://wms.jins-flow.com/): Materials custody and warehouse management system for JINS Company Limited covering fiber logistics, real-time inventory levels, issues, and restock tracking.
 - [AttendSys](https://attendsys.app): Auditable attendance infrastructure for enterprises and campuses featuring GPS geofencing, single-device binding, and tamper-evident audit logs.
+- [ITSU TTU](https://ttuitsu.online/): Official website and student portal for the Information Technology Students Union (ITSU) at Takoradi Technical University featuring executives, events, constitution, and campus updates.
 - [ACCOMODATION FINDER](https://accomodationfinder.infinityfreeapp.com/): Secure room-booking and accommodation discovery platform that protects funds until users physically confirm their rooms.
 - **Mannequin Sales Management System:** Retail inventory tracking, order processing, invoicing, and sales analytics platform built for a Tema-based retail business.
 - **Rent & Hotel Management System:** Hospitality and property platform for hotel bookings, room allocation, rent payments, tenant records, and financial reporting.
